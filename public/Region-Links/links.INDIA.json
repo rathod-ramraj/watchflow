@@ -19,7 +19,7 @@
         },
         {
           "name": "Movies Bazar",
-          "url": "https://www.moviesbazar.media/",
+          "url": "https://www.moviesbazar.video/",
           "logo": "./logo/movies_shows/moviesbazar.png",
           "enabled": true
         },
@@ -37,7 +37,7 @@
         },
         {
           "name": "MovieRulz",
-          "url": "https://www.5movierulz.training/",
+          "url": "https://www.5movierulz.mortgage/",
           "logo": "./logo/movies_shows/movierulz.png",
           "enabled": true
         },
