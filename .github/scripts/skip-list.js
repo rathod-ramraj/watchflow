@@ -16,7 +16,9 @@ const SKIP_URLS = new Set([
   'https://cokcok10.com/',
   'https://stmify.com/',
   'https://shafilm.vip/',
-  'https://wareztuga.io/'
+  'https://wareztuga.io/',
+  'https://www.amcplus.com/login',
+  
 ]);
 
 function normalize(url) {
