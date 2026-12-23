@@ -37,7 +37,7 @@
         },
         {
           "name": "MovieRulz",
-          "url": "https://www.5movierulz.boutique/",
+          "url": "https://www.5movierulz.equipment/",
           "logo": "./logo/movies_shows/movierulz.png",
           "enabled": true
         },
@@ -67,7 +67,7 @@
         },
         {
           "name": "hdhub4u",
-          "url": "https://new18.hdhub4u.cl/",
+          "url": "https://new19.hdhub4u.cl/",
           "logo": "./logo/movies_shows/hdhub4u.png",
           "enabled": true
         },
