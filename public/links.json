@@ -208,6 +208,13 @@
           "url": "https://atlantic.st/",
           "logo": "./logo/movies_shows/atlantic.png",
           "enabled": true
+        },
+        {
+          "name": "flicx",
+          "url": "https://fli.cx/",
+          "logo": "./logo/movies_shows/flicx.png",
+          "enabled": true,
+          "status": "new"
         }
       ]
     },
@@ -369,6 +376,13 @@
           "url": "https://allmanga.to/",
           "logo": "./logo/anime/allmanga.png",
           "enabled": true
+        },
+        {
+          "name": "anigato",
+          "url": "https://anigato.lol//",
+          "logo": "./logo/anime/anigato.png",
+          "enabled": true,
+          "status": "new"
         }
       ]
     },
