@@ -317,9 +317,9 @@
           "enabled": true
         },
         {
-          "name": "FAnime",
-          "url": "https://fanime.tv/",
-          "logo": "./logo/anime/fanime.png",
+          "name": "AnivTv",
+          "url": "https://aniv.tv/",
+          "logo": "./logo/anime/anitv.png",
           "enabled": false
         },
         {
@@ -381,6 +381,13 @@
           "name": "anigato",
           "url": "https://anigato.lol//",
           "logo": "./logo/anime/anigato.png",
+          "enabled": true,
+          "status": "new"
+        },
+        {
+          "name": "anivault",
+          "url": "https://www.anivault.co/",
+          "logo": "./logo/anime/anivault.svg",
           "enabled": true,
           "status": "new"
         }
@@ -838,7 +845,7 @@
         },
         {
           "name": "YouCine",
-          "url": "https://down-master-speed.xyz/",
+          "url": "https://youcineapktv.com/",
           "logo": "./logo/livetv/youcine.webp",
           "enabled": true
         },

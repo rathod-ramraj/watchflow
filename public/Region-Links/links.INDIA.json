@@ -140,7 +140,7 @@
         {
           "name": "7 Reels",
           "url": "https://7reels.cc/",
-          "logo": "./logo/movies_shows/7-reels.svg"
+          "logo": "./logo/movies/7-reels.svg"
         },
         {
           "name": "GhostFlix",
@@ -453,7 +453,7 @@
         },
         {
           "name": "YouCine",
-          "url": "https://down-master-speed.xyz/",
+          "url": "https://youcineapktv.com/",
           "logo": "./logo/livetv/youcine.webp",
           "enabled": true
         },
