@@ -122,7 +122,7 @@
         },
         {
           "name": "Moviebox",
-          "url": "https://moviebox.ac/",
+          "url": "https://moviebox26.com/",
           "logo": "./logo/movies_shows/moviebox.png",
           "enabled": true
         },
@@ -294,7 +294,7 @@
         },
         {
           "name": "AnimeTVPlus",
-          "url": "https://watchanimez.me/",
+          "url": "https://animetvplus.xyz/",
           "logo": "./logo/anime/animetvplus.png",
           "enabled": true
         },
